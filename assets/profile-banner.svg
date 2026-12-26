@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="280" viewBox="0 0 1200 280" role="img" aria-labelledby="title desc">
+<title id="title">Logeshwaran G — AI and backend developer</title>
+<desc id="desc">Dark navy profile banner with silver typography, gold and cyan accents for LB Digital Creations and AL Technologies.</desc>
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#07101e"/><stop offset=".64" stop-color="#12263c"/><stop offset="1" stop-color="#142d4c"/></linearGradient>
+  <linearGradient id="line" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#d9b771"/><stop offset=".50" stop-color="#e1effb"/><stop offset="1" stop-color="#57d4ee"/></linearGradient>
+  <radialGradient id="orb"><stop offset="0" stop-color="#4ad4f3" stop-opacity=".20"/><stop offset="1" stop-color="#4ad4f3" stop-opacity="0"/></radialGradient>
+</defs>
+<rect x="1" y="1" width="1198" height="278" rx="24" fill="url(#bg)" stroke="#315073" stroke-width="2"/>
+<circle cx="1015" cy="140" r="200" fill="url(#orb)"/>
+<g fill="none" stroke="#81ddf0" stroke-opacity=".23">
+<ellipse cx="1013" cy="140" rx="149" ry="85" transform="rotate(-25 1013 140)"/>
+<ellipse cx="1013" cy="140" rx="113" ry="132" transform="rotate(39 1013 140)"/>
+<circle cx="1013" cy="140" r="82"/>
+<path d="M846 140h334M1013 0v280" stroke-dasharray="2 12"/>
+</g>
+<circle cx="1130" cy="79" r="5" fill="#e4ce97"/>
+<circle cx="894" cy="198" r="5" fill="#74e0ed"/>
+<text x="68" y="58" font-family="Arial,Helvetica,sans-serif" font-size="16" font-weight="700" letter-spacing="4" fill="#b4c8db">ENGINEER · BUILDER · FOUNDER</text>
+<text x="65" y="130" font-family="Arial,Helvetica,sans-serif" font-size="66" font-weight="700" letter-spacing="-2" fill="#f0f7ff">Logeshwaran G</text>
+<text x="68" y="174" font-family="Arial,Helvetica,sans-serif" font-size="26" font-weight="400" fill="#bdcce0">AI &amp; backend developer</text>
+<rect x="68" y="196" width="675" height="2.5" rx="1.25" fill="url(#line)"/>
+<g font-family="Arial,Helvetica,sans-serif" font-weight="700" font-size="19">
+<circle cx="74" cy="228" r="4" fill="#e1c88c"/><text x="88" y="234" fill="#e5c98b">LB DIGITAL CREATIONS</text>
+<circle cx="351" cy="228" r="4" fill="#76dff2"/><text x="365" y="234" fill="#a3e3f3">AL TECHNOLOGIES</text>
+</g>
+<g font-family="Arial,Helvetica,sans-serif" text-anchor="middle">
+<text x="1013" y="162" font-size="77" font-weight="700" letter-spacing="-7" fill="#e7f3ff">LG</text>
+<text x="1013" y="194" font-size="11" font-weight="700" letter-spacing="3" fill="#b4c8db">BUILD FOR IMPACT</text>
+</g>
+</svg>
